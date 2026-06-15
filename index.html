@@ -1,0 +1,517 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<style>
+... CSS ASLI ...
+</style>
+
+</head>
+<body>
+
+<section id="sdpt">
+
+<section id="sdpt">
+
+<style>
+
+/* BASE */
+
+#sdpt{
+background:#0a0f14;
+color:#e8f4ff;
+font-family:system-ui,-apple-system,Segoe UI,Roboto;
+padding:120px 20px;
+overflow:visible;
+}
+
+.sdpt-container{
+max-width:1200px;
+margin:auto;
+padding:0 16px;
+}
+
+/* SCROLL REVEAL */
+
+.reveal{
+opacity:0;
+transform:translateY(60px);
+transition:all 1s ease;
+}
+
+.reveal.visible{
+opacity:1;
+transform:translateY(0);
+}
+
+/* HEADER */
+
+.sdpt-header{
+text-align:center;
+margin-bottom:120px;
+}
+
+.sdpt-header h1{
+font-size:54px;
+color:#6fe6ff;
+margin-bottom:20px;
+}
+
+.sdpt-header p{
+max-width:760px;
+margin:auto;
+color:#9fb6c5;
+line-height:1.7;
+}
+
+/* FRAMEWORK */
+
+.sdpt-framework{
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:28px;
+margin-bottom:120px;
+}
+
+.sdpt-card{
+background:#11161c;
+border:1px solid #1c3947;
+border-radius:12px;
+padding:26px;
+transition:.35s;
+}
+
+.sdpt-card:hover{
+border-color:#39d5ff;
+transform:translateY(-6px);
+box-shadow:0 0 25px rgba(57,213,255,.2);
+}
+
+.sdpt-card h3{
+color:#6fe6ff;
+margin-bottom:6px;
+}
+
+.sdpt-card a{
+color:#6fe6ff;
+text-decoration:none;
+}
+
+.sdpt-highlight{
+color:#ffffff;
+font-weight:600;
+}
+
+/* DISTORTION VISUAL */
+
+.sdpt-layers{
+position:relative;
+margin:140px auto;
+width:100%;
+max-width:720px;
+
+/* ratio container */
+padding-top:44%;
+
+overflow:visible;
+}
+
+.layer{
+position:absolute;
+border:1px solid #39d5ff;
+border-radius:1000px;
+left:50%;
+top:50%;
+transform:translate(-50%,-50%);
+animation:distort 12s ease-in-out infinite;
+}
+
+/* smaller layers */
+
+.layer1{
+width:75%;
+height:30%;
+}
+
+.layer2{
+width:60%;
+height:24%;
+}
+
+.layer3{
+width:46%;
+height:18%;
+}
+
+.layer4{
+width:34%;
+height:14%;
+}
+
+.layer5{
+width:22%;
+height:9%;
+}
+
+@keyframes distort{
+0%{transform:translate(-50%,-50%) scale(1)}
+50%{transform:translate(-50%,-50%) scale(1.04)}
+100%{transform:translate(-50%,-50%) scale(1)}
+}
+
+/* RESEARCH MAP */
+
+.sdpt-network{
+margin:140px auto;
+max-width:760px;
+text-align:center;
+}
+
+svg{
+max-width:100%;
+height:auto;
+}
+
+.node{
+fill:#15232d;
+stroke:#6fe6ff;
+stroke-width:2;
+}
+
+.node-text{
+fill:#ffffff;
+font-size:13px;
+text-anchor:middle;
+}
+
+.link{
+stroke:#39d5ff;
+stroke-width:2;
+stroke-dasharray:6;
+animation:flow 6s linear infinite;
+marker-end:url(#arrow);
+}
+
+@keyframes flow{
+to{stroke-dashoffset:-30;}
+}
+
+/* SECTION */
+
+.sdpt-section{
+margin:160px auto;
+max-width:900px;
+text-align:center;
+}
+
+.sdpt-section h2{
+color:#6fe6ff;
+margin-bottom:40px;
+}
+
+/* PIPELINE */
+
+.sdpt-pipeline{
+display:flex;
+justify-content:center;
+gap:25px;
+flex-wrap:wrap;
+}
+
+.sdpt-stage{
+background:#11161c;
+border:1px solid #1c3947;
+padding:16px 22px;
+border-radius:8px;
+color:#ffffff;
+}
+
+/* TIMELINE */
+
+.sdpt-timeline-wrapper{
+margin:160px auto;
+max-width:900px;
+text-align:center;
+}
+
+.sdpt-timeline text{
+fill:#ffffff;
+font-size:13px;
+font-weight:600;
+}
+
+/* FOOTER */
+
+.sdpt-footer{
+margin-top:160px;
+text-align:center;
+color:#9fb6c5;
+}
+
+.sdpt-author{
+margin-top:30px;
+border-top:1px solid #1c3947;
+padding-top:20px;
+color:#ffffff;
+}
+
+/* MOBILE */
+
+@media(max-width:768px){
+
+#sdpt{
+padding:80px 16px;
+}
+
+.sdpt-framework{
+grid-template-columns:1fr;
+gap:18px;
+}
+
+.sdpt-header h1{
+font-size:32px;
+}
+
+.sdpt-pipeline{
+flex-direction:column;
+align-items:center;
+gap:14px;
+}
+
+.sdpt-stage{
+width:100%;
+max-width:260px;
+}
+
+.sdpt-timeline text{
+font-size:11px;
+}
+
+}
+
+</style>
+
+
+<div class="sdpt-container">
+
+<!-- HEADER -->
+
+<div class="sdpt-header reveal">
+
+<h1>SDPT Master Framework</h1>
+
+<p>
+Structural Distortion–Proportionality Theory explains how organizations experience instability when adaptation to rule-driven digital markets becomes distorted.
+</p>
+
+<p>
+Structural Distortion–Proportionality Theory menjelaskan bagaimana organisasi mengalami ketidakstabilan ketika adaptasi terhadap pasar digital berbasis aturan mengalami distorsi.
+</p>
+
+</div>
+
+
+<!-- SDPT CARDS -->
+
+<div class="sdpt-framework reveal">
+
+<div class="sdpt-card">
+<h3>RDMA</h3>
+<p class="sdpt-highlight">Rule-Driven Market Adaptation</p>
+</div>
+
+<div class="sdpt-card">
+<h3><a href="https://www.thewicaksonos.info/strategic-adaptation-asymmetry-saa-mot" target="_blank">SAA-MOT</a></h3>
+<p class="sdpt-highlight">Strategic Adaptation Asymmetry</p>
+</div>
+
+<div class="sdpt-card">
+<h3><a href="https://www.thewicaksonos.info/performative-busyness-leadership.html" target="_blank">PBL</a></h3>
+<p class="sdpt-highlight">Performative Busyness Leadership</p>
+</div>
+
+<div class="sdpt-card">
+<h3><a href="https://medium.com/@sa3o.sinergi/saat-respons-kehilangan-proporsi-dari-organisasi-modern-menuju-teori-peradaban-20e08631c9f1" target="_blank">PCRF</a></h3>
+<p class="sdpt-highlight">Perception-Centered Reputation Framework</p>
+</div>
+
+<div class="sdpt-card">
+<h3><a href="https://www.thewicaksonos.info/meaning-mediation-strategy.html" target="_blank">IMS</a></h3>
+<p class="sdpt-highlight">Interpretive Mediation Strategy</p>
+</div>
+
+<div class="sdpt-card">
+<h3>SPS</h3>
+<p class="sdpt-highlight">Structural Proportional Strategy</p>
+</div>
+
+</div>
+
+
+<!-- DISTORTION VISUAL -->
+
+<div class="sdpt-layers reveal">
+
+<div class="layer layer1"></div>
+<div class="layer layer2"></div>
+<div class="layer layer3"></div>
+<div class="layer layer4"></div>
+<div class="layer layer5"></div>
+
+</div>
+
+
+<!-- RESEARCH ARCHITECTURE MAP -->
+
+<div class="sdpt-network reveal">
+
+<h2 style="color:#6fe6ff">Research Architecture Map</h2>
+
+<svg viewBox="0 0 600 380">
+
+<defs>
+<marker id="arrow" markerWidth="10" markerHeight="10" refX="6" refY="3" orient="auto">
+<path d="M0,0 L0,6 L6,3 z" fill="#39d5ff"/>
+</marker>
+</defs>
+
+<line class="link" x1="300" y1="80" x2="300" y2="150"/>
+<line class="link" x1="300" y1="150" x2="150" y2="230"/>
+<line class="link" x1="300" y1="150" x2="450" y2="230"/>
+<line class="link" x1="150" y1="260" x2="300" y2="320"/>
+<line class="link" x1="450" y1="260" x2="300" y2="320"/>
+
+<circle class="node" cx="300" cy="60" r="34"/>
+<text class="node-text" x="300" y="65">RDMA</text>
+
+<circle class="node" cx="300" cy="150" r="34"/>
+<text class="node-text" x="300" y="155">SAA</text>
+
+<circle class="node" cx="150" cy="230" r="34"/>
+<text class="node-text" x="150" y="235">SAA-MOT</text>
+
+<circle class="node" cx="450" cy="230" r="34"/>
+<text class="node-text" x="450" y="235">PBL</text>
+
+<circle class="node" cx="300" cy="320" r="36"/>
+<text class="node-text" x="300" y="325">IMS</text>
+
+</svg>
+
+</div>
+
+
+<!-- EMPIRICAL PATHWAYS -->
+
+<div class="sdpt-section reveal">
+
+<h2>Empirical Research Pathways</h2>
+
+<div class="sdpt-pipeline">
+
+<div class="sdpt-stage">Environmental Pressure</div>
+<div class="sdpt-stage">Adaptation Asymmetry</div>
+<div class="sdpt-stage">Signaling Escalation</div>
+<div class="sdpt-stage">Interpretive Instability</div>
+<div class="sdpt-stage">Market Stability</div>
+
+</div>
+
+</div>
+
+
+<!-- TESTABLE PROPOSITIONS -->
+
+<div class="sdpt-section reveal">
+
+<h2>SDPT Testable Propositions</h2>
+
+<p>P1 Environmental pressure increases adaptation asymmetry.</p>
+<p>P2 Adaptation asymmetry increases signaling escalation.</p>
+<p>P3 Signaling escalation amplifies interpretive instability.</p>
+<p>P4 Interpretive instability increases volatility in market stability.</p>
+<p>P5 Structural proportional strategy reduces instability.</p>
+
+</div>
+
+
+<!-- TIMELINE -->
+
+<div class="sdpt-timeline-wrapper reveal">
+
+<h2 style="color:#6fe6ff">SDPT Theory Development Timeline</h2>
+
+<svg class="sdpt-timeline" viewBox="0 0 700 180">
+
+<line x1="40" y1="80" x2="660" y2="80" stroke="#39d5ff" stroke-width="2"/>
+
+<circle cx="60" cy="80" r="8" fill="#39d5ff"/>
+<text x="45" y="110">RDMA</text>
+
+<circle cx="180" cy="80" r="8" fill="#39d5ff"/>
+<text x="160" y="110">SAA-MOT</text>
+
+<circle cx="300" cy="80" r="8" fill="#39d5ff"/>
+<text x="285" y="110">PBL</text>
+
+<circle cx="420" cy="80" r="8" fill="#39d5ff"/>
+<text x="400" y="110">PCRF</text>
+
+<circle cx="540" cy="80" r="8" fill="#39d5ff"/>
+<text x="525" y="110">IMS</text>
+
+<circle cx="640" cy="80" r="10" fill="#6fe6ff"/>
+<text x="620" y="110">SPS</text>
+
+</svg>
+
+</div>
+
+
+<!-- FOOTER -->
+
+<div class="sdpt-footer reveal">
+
+<p>Structural Distortion–Proportionality Theory (SDPT)</p>
+
+<p>Understanding organizational stability in rule-driven digital markets</p>
+
+<div class="sdpt-author">
+<p><em>Conceptual framework developed by Satrio Arry Wicaksono</em></p>
+</div>
+
+</div>
+
+</div>
+
+
+<script>
+
+const reveals=document.querySelectorAll('.reveal')
+
+function revealOnScroll(){
+
+reveals.forEach(el=>{
+const top=el.getBoundingClientRect().top
+if(top<window.innerHeight-80){
+el.classList.add('visible')
+}
+})
+
+}
+
+window.addEventListener('scroll',revealOnScroll)
+revealOnScroll()
+
+</script>
+
+</section>
+
+<script>
+... SCRIPT REVISI ...
+</script>
+
+</section>
+
+</body>
+</html>
